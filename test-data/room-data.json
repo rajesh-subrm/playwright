@@ -1,0 +1,9 @@
+{
+"roomName":"104",
+"type":"Single",
+"accessible":false,
+"description":"Details for room 104",
+"image":"https://www.mwtestconsultancy.co.uk/img/room1.jpg",
+"roomPrice": 400,
+"features":["WiFi","TV","Radio","Refreshments","Safe","Views"]
+}

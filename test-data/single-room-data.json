@@ -1,0 +1,9 @@
+{
+    "firstName" : "Bob",
+    "LastName"  : "Simon",
+    "Email"     : "abc123@gmail.com",
+    "Phone"     : "222-333-4444",
+    "Room"      : "Single",
+    "Checkin"   : "2027-01-20",
+    "Checkout"  : "2027-01-21"
+}

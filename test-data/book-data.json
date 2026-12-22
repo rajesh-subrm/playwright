@@ -1,0 +1,10 @@
+{
+      "bookingdates": {
+        "checkin": "2027-03-01",
+        "checkout": "2027-03-05"
+      },
+      "depositpaid": true,
+      "firstname": "Jim",
+      "lastname": "Dear",
+      "roomid": 2
+}
